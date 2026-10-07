@@ -2,6 +2,7 @@
 import Navigation from '../components/Navigation.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/globals.css';
+import Menu from '../components/Menu.astro';
 
 const pageTitle = 'Página Inicial';
 ---
@@ -15,8 +16,12 @@ const pageTitle = 'Página Inicial';
     <title>{pageTitle}</title>
   </head>
   <body>
+    <Menu />
     <Navigation />
     <h1>{pageTitle}</h1>
     <Footer />
+    <script>
+      import "../scripts/menu.js";
+    </script>
   </body>
 </html>
